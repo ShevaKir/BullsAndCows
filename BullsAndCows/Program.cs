@@ -11,7 +11,7 @@ class Program
 
             BullsCowsResult bulls = game.CheckCombination(user);
 
-
+            Console.SetCursorPosition(0, 5);
             Console.WriteLine($"Bulls: {bulls.Bulls}, Cows: {bulls.Cows}");
         }
     }

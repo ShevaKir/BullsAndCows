@@ -95,7 +95,7 @@ public static class UI
             DrawSymbol(Start + oldFocus * Step, ' ');
             HandleKey(button.Key);
             DrawNumber(focusedNumber);
-            DrawSymbol(Start + oldFocus * Step, '*');
+            DrawSymbol(Start + focusedNumber * Step, '*');
         }
 
         Console.CursorVisible = true;

@@ -80,7 +80,7 @@ public static class UI
     {
         Console.CursorVisible = false;
         DrawNumbers();
-        DrawSymbol(Start, '*');
+        DrawSymbol(Start + focusedNumber * Step, '*');
 
         while (true)
         {

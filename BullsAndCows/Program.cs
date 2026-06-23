@@ -4,14 +4,15 @@ class Program
 {
     static void Main(string[] args)
     {
-        int[] generatedDigits = SecretGenerator.Generate(4);
-        
-        Game game = new Game(generatedDigits);
-        
-        int[] userNumbers = new []{ 1, 2, 3, 4 };
-        
-        BullsCowsResult result = game.CheckCombination(userNumbers);
+        Game game = new Game(SecretGenerator.Generate(4));
+        while (true)
+        {
+            int[] user = UI.ReadNumbers();
 
-        Console.WriteLine($"Bulls: {result.Bulls}, Cows: {result.Cows}");
+            BullsCowsResult bulls = game.CheckCombination(user);
+
+
+            Console.WriteLine($"Bulls: {bulls.Bulls}, Cows: {bulls.Cows}");
+        }
     }
 }
